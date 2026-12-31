@@ -610,7 +610,7 @@ def inicio():
     <!-- PORTADA -->
     <section class="hero">
       <div class="etiqueta-cursiva">Con mucho amor</div>
-      <h1>🌹PARA TI MI SAHORI🌹</h1>
+      <h1>🌹PARA TI MI NIÑA HERMOSA 🌹</h1>
       <p class="subtexto">Cada pétalo guarda una parte de lo mucho que te amo y que significas para mí</p>
       <div class="flor-hero">❀</div>
       <div class="scroll-guia">desliza para descubrir<br>↓</div>
@@ -656,7 +656,7 @@ def inicio():
         </div>
         <div class="card-razon">
           <div class="icono">🌷</div>
-          <h4>Tu risa</h4>
+          <h4>Tu voz</h4>
           <p>Mi sonido favorito en todo el universo.</p>
         </div>
         <div class="card-razon">
@@ -726,8 +726,8 @@ def inicio():
       </p>
       <div style="font-size: 28px; margin-top: 14px;">💖</div>
       <div class="etiqueta-cursiva" style="margin-top: 22px;">Hecho con cariño, solo para ti 🌸</div>
-      <div class="dedicatoria-final">De: Pibble</div>
-      <div class="dedicatoria-final">Para:Diana</div>
+      <div class="dedicatoria-final">De: ASBEL</div>
+      <div class="dedicatoria-final">Para: MI SAHORI</div>
     </section>
 
   </main>
@@ -735,7 +735,7 @@ def inicio():
 <script>
   const playlist = [
     {
-      titulo: "Con mucho amor para ti",
+      titulo: "Con mucho amor para ti mi niña hermosa",
       audio: "/canción5.mp3",
       portada: "/portada5.png"
     },

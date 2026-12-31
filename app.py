@@ -735,7 +735,7 @@ def inicio():
 <script>
   const playlist = [
     {
-      titulo: "Con mucho amor para ti mi niña hermosa",
+      titulo: "Harvey",
       audio: "/canción5.mp3",
       portada: "/portada5.png"
     },

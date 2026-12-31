@@ -50,7 +50,7 @@ def inicio():
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PARA TI DIANA🌹</title>
+<title>🌹PARA TI MI AMOR🌹</title>
 <script>
   function abrirRegalo() {
     var pantalla = document.getElementById("pantalla-regalo");
@@ -572,7 +572,7 @@ def inicio():
   <!-- PANTALLA INICIAL DE REGALO -->
   <div id="pantalla-regalo" onclick="abrirRegalo()">
     <div class="caja-regalo">🎁</div>
-    <div class="texto-regalo">HECHO CON MUCHO CARIÑO PARA TI🌹</div>
+    <div class="texto-regalo">HECHO CON MUCHO CARIÑO PARA TI MI NIÑA HERMOSA,MI SAHORI🌹</div>
   </div>
 
   <!-- REPRODUCTOR FLOTANTE -->

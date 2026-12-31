@@ -610,7 +610,7 @@ def inicio():
     <!-- PORTADA -->
     <section class="hero">
       <div class="etiqueta-cursiva">Con mucho amor</div>
-      <h1>🌹PARA TI SAHORI 🌹</h1>
+      <h1>🌹PARA TI SAHORI🌹</h1>
       <p class="subtexto">Cada pétalo guarda una parte de lo mucho que te amo y que significas para mí</p>
       <div class="flor-hero">❀</div>
       <div class="scroll-guia">desliza para descubrir<br>↓</div>
